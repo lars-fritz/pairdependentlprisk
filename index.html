@@ -85,6 +85,10 @@ table.tbl th:first-child,table.tbl td:first-child{text-align:left}
 .refs h2{font-size:1.2em;margin-bottom:14px;color:var(--black)}
 .ref{font-size:.9em;color:#444;margin-bottom:9px;padding-left:26px;text-indent:-26px;line-height:1.55}.ref a{color:var(--gold);word-break:break-word}
 .footer{text-align:center;padding:24px;margin-top:8px;color:#8b857c;font-size:.88em;font-style:italic}
+.video-shell{background:var(--black);border-radius:10px;overflow:hidden;border:1px solid var(--line);box-shadow:0 8px 28px rgba(45,45,45,.08);margin:20px 0 14px}
+.video-shell video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#1a1a1a}
+.video-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.84em;color:var(--muted)}
+.video-meta a{color:var(--gold);font-weight:650;text-decoration:none}.video-meta a:hover{text-decoration:underline}
 @media(max-width:760px){body{padding:10px}.header{padding:28px 20px}h1{font-size:1.65em}.section{padding:23px 18px}.two-col{grid-template-columns:1fr}.finding-strip,.readouts{grid-template-columns:1fr 1fr}canvas.chart{height:310px}.scale-meter{grid-template-columns:115px 1fr 48px}.container{max-width:100%}}
 @media(max-width:430px){.finding-strip,.readouts{grid-template-columns:1fr}.header{padding:24px 16px}.section{padding:21px 14px}h1{font-size:1.48em}.chart-wrap{padding:8px}.scale-meter{grid-template-columns:100px 1fr 43px;font-size:.76em}}
 </style>
@@ -104,6 +108,20 @@ table.tbl th:first-child,table.tbl td:first-child{text-align:left}
     <div class="finding"><span class="value">0.000110%</span><span class="label">USDC/USDT ordinary one-year endpoint IL</span></div>
   </div>
 </header>
+
+<section class="section">
+  <h2 class="section-title">The two-minute version</h2>
+  <p class="section-subtitle">A narrated, captioned introduction for a motivated non-specialist</p>
+  <p class="narrative">Start here if the formulas are unfamiliar. The animation explains the relative price, the elastic-band intuition, the difference between endpoint IL and the pathwise fee opportunity, and the empirical hierarchy across the four pairs.</p>
+  <div class="video-shell">
+    <video controls preload="metadata" poster="video/preview-1.png" aria-label="Animated introduction to relative-price confinement and impermanent loss">
+      <source src="video/relative-price-summary.mp4" type="video/mp4">
+      <track kind="captions" src="video/captions.vtt" srclang="en" label="English" default>
+      Your browser does not support embedded video. The transcript is linked below.
+    </video>
+  </div>
+  <div class="video-meta"><span>1:44 · narration · on-screen and selectable English captions</span><a href="video/TRANSCRIPT.md">Read the full transcript →</a></div>
+</section>
 
 <div class="part-divider"><h2>Part I: The Relevant Random Variable</h2><p>An LP does not hold two independent dollar processes. It holds their ratio.</p></div>
 
